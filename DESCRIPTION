@@ -1,9 +1,12 @@
 Package: smartoptimr
-Title: What the Package Does (One Line, Title Case)
+Title: Symbolic Derivatives and Optimization for Maximum Likelihood
 Version: 0.0.0.9000
 Authors@R: 
-    person("First", "Last", , "first.last@example.com", role = c("aut", "cre"))
-Description: What the package does (one paragraph).
+    person("Jokhrof Ahmed", "Doha", email = "s-2021711817@isrt.du.ac.bd", role = c("aut", "cre"))
+Description: Derives gradients and Hessians of log-likelihoods and other
+    functions symbolically and returns them as R functions. Includes negative
+    log-likelihoods for 30 distributions, numerical differentiation and
+    integration, and an optimizer with multiple starting values.
 License: MIT + file LICENSE
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
@@ -13,5 +16,5 @@ Imports:
     Deriv,
     numDeriv,
     Ryacas
-URL: https://github.com/Jokhrof042/smartoptimr
-BugReports: https://github.com/Jokhrof042/smartoptimr/issues
+URL: https://github.com/Jokhrof-Doha/smartoptimr
+BugReports: https://github.com/Jokhrof-Doha/smartoptimr/issues
